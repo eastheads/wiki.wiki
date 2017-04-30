@@ -1,2 +1,2 @@
 # Internet Privacy
-* [Router Settings]
+*[Router Settings](https://github.com/eastheads/wiki/wiki/Internet-Privacy)
