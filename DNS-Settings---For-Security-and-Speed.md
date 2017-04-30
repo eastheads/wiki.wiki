@@ -11,3 +11,16 @@ Common public DNS
 * Comodo - 8.26.56.26/8.20.247.20
 
 Comprehensive List - [Public DNS](https://www.lifewire.com/free-and-public-dns-servers-2626062)
+***
+How to set custom DNS server in router
+***
+1. Login to your router's admin page (usually 192.168.1.1 0r 192.168.1.0). Some ISP provided router will have the administration URL printed at the under belly.
+2. Look for WAN --> WAN DNS Settings 
+3. Replace the address in the DNS Server 1, 2 and 3 with which ever public DNS which you like to use.
+4. Optionally, go to DNS provider's website and make additional settings (see OpenDNS configuration page above)
+
+
+
+
+
+
