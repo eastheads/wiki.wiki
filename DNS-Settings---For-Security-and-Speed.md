@@ -6,9 +6,8 @@ Here is the custom filter settings for OpenDNS Web content filtering. One can se
  
 Common public DNS 
 ***
+* OpenDNS  -  208.67.222.222 / 208.67.220.220
+* Google - 8.8.8.8/8.8.4.4
+* Comodo - 8.26.56.26/8.20.247.20
 
---- | --- | ---
-OpenDNS  | 208.67.222.222 / 208.67.220.220|
-Google   | 8.8.8.8/8.8.4.4|
-Comodo   | 8.26.56.26/8.20.247.20|
 Comprehensive List - [Public DNS](https://www.lifewire.com/free-and-public-dns-servers-2626062)
