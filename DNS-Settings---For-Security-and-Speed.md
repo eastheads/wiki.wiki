@@ -23,9 +23,8 @@ How to set custom DNS server in router
 Choosing the fastest DNS server
 ***
 
-When speed and reliability is the prime motivation for switching to public DNS one can benchmark the best using publicly available tools.
+When speed and reliability is the prime motivation for switching to public DNS one can benchmark the best using publicly available tools (like NameBench or https://www.grc.com/dns/benchmark.htm)
 ![NameBench](https://github.com/eastheads/wiki/blob/master/NameBench.png)
-
 
 
 
