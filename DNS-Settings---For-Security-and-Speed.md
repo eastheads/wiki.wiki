@@ -49,7 +49,11 @@ Google/Bing has an option to restrict porn and other objectionable material/imag
 
 Alternatively, for network-wide setting use the dnsmasq on the router (DD-WRT/Merlin) and edit the .conf files to add the safesearch redirect.
 
-`216.239.38.120 forcesafesearch.google.com`
+`216.239.38.120 forcesafesearch.google.com`  -- this will force the safe search on all google searches
+
+If access to router configuration is restricted, you can do this on each device where you need restriction by editing the host file and adding the respective directives. A good guide on how to do this is here - 
+[Enforcing Google SafeSearch, YouTube, and Bing](https://support.opendns.com/hc/en-us/articles/227986807-How-to-Enforcing-Google-SafeSearch-YouTube-and-Bing)
+
 
 
 
