@@ -24,7 +24,7 @@ Choosing the fastest DNS server
 ***
 
 When speed and reliability is the prime motivation for switching to public DNS one can benchmark the best using publicly available tools.
-
+![NameBench](https://github.com/eastheads/wiki/blob/master/NameBench.png)
 
 
 
