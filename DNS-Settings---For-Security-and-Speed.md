@@ -41,6 +41,15 @@ For more paranoid internet users, DNSSec and DNSCrypt offer some consolation. Wh
 Problem is not all servers implement either or both - for instance, google public DNS enforce DNSSec but not DNSCrypt while OpenDNS do vice versa. 
 You can force DNSSec/DNSCrypt at your network by using a router flashed with open source firmware such as DD-WRT or Tomato. Am running Asus-Merlin custom firmware on the router and have DNSCrypt enabled. Optionally you can download DNSCrypt from [encrypt.org](https://dnscrypt.org) on mac/windows and force encryption.
 
- 
+***
+Some other useful settings one should do to childproof home network
+***
+
+Google/Bing has an option to restrict porn and other objectionable material/images when returning the search results. Likewise Youtube can present kids with all kinds of damaging videos if not restricted.  You can turn safesearch 'on' google results and turn restricted mode 'on' for youtube for all browsers on each device.
+
+Alternatively, for network-wide setting use the dnsmasq on the router (DD-WRT/Merlin) and edit the .conf files to add the safesearch redirect.
+
+`216.239.38.120 forcesafesearch.google.com`
+
 
 
