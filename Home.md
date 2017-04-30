@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Left blank intentionally!.
