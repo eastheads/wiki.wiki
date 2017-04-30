@@ -3,7 +3,7 @@ Sometimes it is advisible to change default ISP specified router settings for th
 In the image above the router (running ASUS-Merlin custom firmware) DNS entries were set to OpenDNS servers run by Cisco for the TLD queries. OpenDNS provides pre-configured DNS filters which provides some advanced filtering capabilities for the content which will be made available on your home network. 
 ![OpenDNS](https://github.com/eastheads/wiki/blob/master/OpenDNS.png)
 Here is the custom filter settings for OpenDNS Web content filtering. One can set varying level of content blocking filter to protect children at home from harmful and objectionable content.By making this setting at router level all the devices in home are protected though it is possible to set the DNS for individual device also.
- 
+*** 
 Common public DNS 
 ***
 * OpenDNS  -  208.67.222.222 / 208.67.220.220
@@ -29,3 +29,7 @@ When speed and reliability is the prime motivation for switching to public DNS o
 Such tools will run DNS tests against different resolvers and list out performance metrics and recommendation. You could then make a measured choice of Nameserver.
 
 ![NameBench Recommendation](https://github.com/eastheads/wiki/blob/master/Namebench-results.png)
+
+***
+Note that changing the DNS server do not disable the ISPs ability to log your browsing activity and sell it (as made legal recently).Additionally with public DNS (like google) you are giving away your internet habit history to another third party. 
+Some of the public DNS services like OpenDNS have provided an option to not log your DNS looks ups. But considering the web content filtering capability and possible speed gains this may be a fair tradeoff. Nothing worse than constantly worrying about kids landing in porn,drug or propaganda sites inadvertently. 
