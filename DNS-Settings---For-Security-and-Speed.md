@@ -56,4 +56,8 @@ If access to router configuration is restricted, you can do this on each device 
 
 ![Google SafeSearch](https://github.com/eastheads/wiki/blob/master/Childproof1.png)
 
+See the SafeSeacrh On at the right top corner.
+
 ![Youtube Restricted Mode](https://github.com/eastheads/wiki/blob/master/Childproof2.png)
+
+Restricted Mode 'On' for Youtube
