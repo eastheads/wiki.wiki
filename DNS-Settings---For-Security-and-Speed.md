@@ -28,4 +28,4 @@ When speed and reliability is the prime motivation for switching to public DNS o
 
 Such tools will run DNS tests against different resolvers and list out performance metrics and recommendation. You could then make a measured choice of Nameserver.
 
-
+![NameBench Recommendation](https://github.com/eastheads/wiki/blob/master/Namebench-results.png)
