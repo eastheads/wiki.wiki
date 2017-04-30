@@ -61,3 +61,13 @@ See the SafeSeacrh On at the right top corner.
 ![Youtube Restricted Mode](https://github.com/eastheads/wiki/blob/master/Childproof2.png)
 
 Restricted Mode 'On' for Youtube
+
+***
+Browser Extensions , Ad-Blockers
+***
+One fun thing to do with flashed router is to install network-wide Ad-Blockers. I have AB-Solution (ad-blocker) installed on router and it eliminated tonnes of annoying popups and ads in every single page on all devices and browsers. This even have white listing option so some of the useful offenders like evite can be white-listed. 
+
+Running extensions like HTTPEverywhere and ADBlock Plus are useful alternatives.
+
+
+
