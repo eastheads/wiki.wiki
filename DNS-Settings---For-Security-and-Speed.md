@@ -19,6 +19,11 @@ How to set custom DNS server in router
 3. Replace the address in the DNS Server 1, 2 and 3 with which ever public DNS which you like to use.
 4. Optionally, go to DNS provider's website and make additional settings (see OpenDNS configuration page above). While some of the services like Comodo and OpenDNS provides you with content filters others like Google are purely for faster performance and provides no content filtering.
 
+***
+Choosing the fastest DNS server
+***
+
+When speed and reliability is the prime motivation for switching to public DNS one can benchmark the best using publicly available tools.
 
 
 
