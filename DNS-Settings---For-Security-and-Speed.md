@@ -54,6 +54,6 @@ Alternatively, for network-wide setting use the dnsmasq on the router (DD-WRT/Me
 If access to router configuration is restricted, you can do this on each device where you need restriction by editing the host file and adding the respective directives. A good guide on how to do this is here - 
 [Enforcing Google SafeSearch, YouTube, and Bing](https://support.opendns.com/hc/en-us/articles/227986807-How-to-Enforcing-Google-SafeSearch-YouTube-and-Bing)
 
+![Google SafeSearch](https://github.com/eastheads/wiki/blob/master/Childproof1.png)
 
-
-
+![Youtube Restricted Mode](https://github.com/eastheads/wiki/blob/master/Childproof2.png)
