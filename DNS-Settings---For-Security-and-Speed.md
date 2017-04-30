@@ -33,3 +33,14 @@ Such tools will run DNS tests against different resolvers and list out performan
 ***
 Note that changing the DNS server do not disable the ISPs ability to log your browsing activity and sell it (as made legal recently).Additionally with public DNS (like google) you are giving away your internet habit history to another third party. 
 Some of the public DNS services like OpenDNS have provided an option to not log your DNS looks ups. But considering the web content filtering capability and possible speed gains this may be a fair tradeoff. Nothing worse than constantly worrying about kids landing in porn,drug or propaganda sites inadvertently. 
+
+***
+DNSCrypt and DNSSec
+***
+For more paranoid internet users, DNSSec and DNSCrypt offer some consolation. While DNSSec validates the the authenticity of DNS lookup responses (think of phishing, hijack your domain lookup and present you with a fake site) DNSCrypt encrypt the traffic (like HTTPS), preventing spoofing. 
+Problem is not all servers implement either or both - for instance, google public DNS enforce DNSSec but not DNSCrypt while OpenDNS do vice versa. 
+You can force DNSSec/DNSCrypt at your network by using a router flashed with open source firmware such as DD-WRT or Tomato. Am running Asus-Merlin custom firmware on the router and have DNSCrypt enabled. Optionally you can download DNSCrypt from [encrypt.org](https://dnscrypt.org) on mac/windows and force encryption.
+
+ 
+
+
